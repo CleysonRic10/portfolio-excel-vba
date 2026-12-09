@@ -1,0 +1,4 @@
+# Arquivos temporarios do Excel
+~$*
+*.tmp
+.DS_Store

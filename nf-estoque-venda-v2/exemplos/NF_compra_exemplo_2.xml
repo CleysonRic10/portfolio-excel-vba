@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NOTA FISCAL FICTÍCIA, criada apenas para fins de estudo e portfólio. -->
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+  <infNFe Id="NFe32261211222333000181550010000013021000013025" versao="4.00">
+    <ide>
+      <cUF>32</cUF>
+      <natOp>VENDA DE MERCADORIA</natOp>
+      <mod>55</mod>
+      <serie>1</serie>
+      <nNF>1302</nNF>
+      <dhEmi>2026-12-03T14:40:00-03:00</dhEmi>
+      <tpNF>1</tpNF>
+    </ide>
+    <emit>
+      <CNPJ>11222333000181</CNPJ>
+      <xNome>ELETRO COMERCIAL EXEMPLO LTDA</xNome>
+      <enderEmit>
+        <xLgr>AVENIDA EXEMPLO</xLgr>
+        <nro>100</nro>
+        <xBairro>CENTRO</xBairro>
+        <xMun>SERRA</xMun>
+        <UF>ES</UF>
+      </enderEmit>
+      <IE>000000000</IE>
+      <CRT>3</CRT>
+    </emit>
+    <dest>
+      <CNPJ>12345678000195</CNPJ>
+      <xNome>EU SOU EMPRESA S/A</xNome>
+      <enderDest>
+        <xMun>VILA VELHA</xMun>
+        <UF>ES</UF>
+      </enderDest>
+    </dest>
+    <det nItem="1">
+      <prod>
+        <cProd>CAB25AZ</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>CABO FLEXÍVEL 2,5MM² 750V AZUL - ROLO 100M</xProd>
+        <NCM>85444900</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>RL</uCom>
+        <qCom>10.0000</qCom>
+        <vUnCom>195.0000000000</vUnCom>
+        <vProd>1950.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>RL</uTrib>
+        <qTrib>10.0000</qTrib>
+        <vUnTrib>195.0000000000</vUnTrib>
+        <vFrete>44.03</vFrete>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMS00>
+            <orig>0</orig>
+            <CST>00</CST>
+            <modBC>3</modBC>
+            <vBC>1994.03</vBC>
+            <pICMS>17.0000</pICMS>
+            <vICMS>338.99</vICMS>
+          </ICMS00>
+        </ICMS>
+        <IPI>
+          <cEnq>999</cEnq>
+          <IPITrib>
+            <CST>50</CST>
+            <vBC>1994.03</vBC>
+            <pIPI>0.0000</pIPI>
+            <vIPI>0.00</vIPI>
+          </IPITrib>
+        </IPI>
+      </imposto>
+    </det>
+    <det nItem="2">
+      <prod>
+        <cProd>DJB32C</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>DISJUNTOR BIPOLAR 32A CURVA C</xProd>
+        <NCM>85362000</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>UN</uCom>
+        <qCom>20.0000</qCom>
+        <vUnCom>41.0000000000</vUnCom>
+        <vProd>820.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>UN</uTrib>
+        <qTrib>20.0000</qTrib>
+        <vUnTrib>41.0000000000</vUnTrib>
+        <vFrete>18.52</vFrete>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMS00>
+            <orig>0</orig>
+            <CST>00</CST>
+            <modBC>3</modBC>
+            <vBC>838.52</vBC>
+            <pICMS>17.0000</pICMS>
+            <vICMS>142.55</vICMS>
+          </ICMS00>
+        </ICMS>
+        <IPI>
+          <cEnq>999</cEnq>
+          <IPITrib>
+            <CST>50</CST>
+            <vBC>838.52</vBC>
+            <pIPI>5.0000</pIPI>
+            <vIPI>41.93</vIPI>
+          </IPITrib>
+        </IPI>
+      </imposto>
+    </det>
+    <det nItem="3">
+      <prod>
+        <cProd>REF50W</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>REFLETOR LED 50W 6500K IP66</xProd>
+        <NCM>94054200</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>UN</uCom>
+        <qCom>30.0000</qCom>
+        <vUnCom>47.9000000000</vUnCom>
+        <vProd>1437.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>UN</uTrib>
+        <qTrib>30.0000</qTrib>
+        <vUnTrib>47.9000000000</vUnTrib>
+        <vFrete>32.45</vFrete>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMS00>
+            <orig>0</orig>
+            <CST>00</CST>
+            <modBC>3</modBC>
+            <vBC>1469.45</vBC>
+            <pICMS>17.0000</pICMS>
+            <vICMS>249.81</vICMS>
+          </ICMS00>
+        </ICMS>
+        <IPI>
+          <cEnq>999</cEnq>
+          <IPITrib>
+            <CST>50</CST>
+            <vBC>1469.45</vBC>
+            <pIPI>10.0000</pIPI>
+            <vIPI>146.95</vIPI>
+          </IPITrib>
+        </IPI>
+      </imposto>
+    </det>
+    <total>
+      <ICMSTot>
+        <vBC>4302.00</vBC>
+        <vICMS>731.35</vICMS>
+        <vProd>4207.00</vProd>
+        <vFrete>95.00</vFrete>
+        <vIPI>188.88</vIPI>
+        <vNF>4490.88</vNF>
+      </ICMSTot>
+    </total>
+    <transp>
+      <modFrete>0</modFrete>
+    </transp>
+    <infAdic>
+      <obsCont xCampo="CLIENTE">
+        <xTexto>JOAO FULANO DE TAL</xTexto>
+      </obsCont>
+      <obsCont xCampo="CLIENTE_DOC">
+        <xTexto>121.232.343/55</xTexto>
+      </obsCont>
+      <obsCont xCampo="CLIENTE_CIDADE">
+        <xTexto>VITÓRIA/ES</xTexto>
+      </obsCont>
+    </infAdic>
+  </infNFe>
+  </NFe>
+</nfeProc>

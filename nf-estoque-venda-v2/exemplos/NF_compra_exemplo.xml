@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NOTA FISCAL FICTÍCIA, criada apenas para fins de estudo e portfólio. -->
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+  <infNFe Id="NFe32261144555666000181550010000012341000012343" versao="4.00">
+    <ide>
+      <cUF>32</cUF>
+      <natOp>VENDA DE MERCADORIA</natOp>
+      <mod>55</mod>
+      <serie>1</serie>
+      <nNF>1234</nNF>
+      <dhEmi>2026-11-28T09:15:00-03:00</dhEmi>
+      <tpNF>1</tpNF>
+    </ide>
+    <emit>
+      <CNPJ>44555666000181</CNPJ>
+      <xNome>ABC MATERIAL ELETRICO S/A</xNome>
+      <enderEmit>
+        <xLgr>AVENIDA EXEMPLO</xLgr>
+        <nro>100</nro>
+        <xBairro>CENTRO</xBairro>
+        <xMun>SERRA</xMun>
+        <UF>ES</UF>
+      </enderEmit>
+      <IE>000000000</IE>
+      <CRT>3</CRT>
+    </emit>
+    <dest>
+      <CNPJ>12345678000195</CNPJ>
+      <xNome>EU SOU EMPRESA S/A</xNome>
+      <enderDest>
+        <xMun>VILA VELHA</xMun>
+        <UF>ES</UF>
+      </enderDest>
+    </dest>
+    <det nItem="1">
+      <prod>
+        <cProd>CAB25AZ</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>CABO FLEXÍVEL 2,5MM² 750V AZUL - ROLO 100M</xProd>
+        <NCM>85444900</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>RL</uCom>
+        <qCom>20.0000</qCom>
+        <vUnCom>189.9000000000</vUnCom>
+        <vProd>3798.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>RL</uTrib>
+        <qTrib>20.0000</qTrib>
+        <vUnTrib>189.9000000000</vUnTrib>
+        <vFrete>76.06</vFrete>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMS00>
+            <orig>0</orig>
+            <CST>00</CST>
+            <modBC>3</modBC>
+            <vBC>3874.06</vBC>
+            <pICMS>17.0000</pICMS>
+            <vICMS>658.59</vICMS>
+          </ICMS00>
+        </ICMS>
+        <IPI>
+          <cEnq>999</cEnq>
+          <IPITrib>
+            <CST>50</CST>
+            <vBC>3874.06</vBC>
+            <pIPI>0.0000</pIPI>
+            <vIPI>0.00</vIPI>
+          </IPITrib>
+        </IPI>
+      </imposto>
+    </det>
+    <det nItem="2">
+      <prod>
+        <cProd>DJB32C</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>DISJUNTOR BIPOLAR 32A CURVA C</xProd>
+        <NCM>85362000</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>UN</uCom>
+        <qCom>40.0000</qCom>
+        <vUnCom>42.5000000000</vUnCom>
+        <vProd>1700.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>UN</uTrib>
+        <qTrib>40.0000</qTrib>
+        <vUnTrib>42.5000000000</vUnTrib>
+        <vFrete>34.05</vFrete>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMS00>
+            <orig>0</orig>
+            <CST>00</CST>
+            <modBC>3</modBC>
+            <vBC>1734.05</vBC>
+            <pICMS>17.0000</pICMS>
+            <vICMS>294.79</vICMS>
+          </ICMS00>
+        </ICMS>
+        <IPI>
+          <cEnq>999</cEnq>
+          <IPITrib>
+            <CST>50</CST>
+            <vBC>1734.05</vBC>
+            <pIPI>5.0000</pIPI>
+            <vIPI>86.70</vIPI>
+          </IPITrib>
+        </IPI>
+      </imposto>
+    </det>
+    <det nItem="3">
+      <prod>
+        <cProd>CT25220</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>CONTATOR TRIPOLAR 25A BOBINA 220V</xProd>
+        <NCM>85364900</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>UN</uCom>
+        <qCom>15.0000</qCom>
+        <vUnCom>138.0000000000</vUnCom>
+        <vProd>2070.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>UN</uTrib>
+        <qTrib>15.0000</qTrib>
+        <vUnTrib>138.0000000000</vUnTrib>
+        <vFrete>41.46</vFrete>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMS00>
+            <orig>0</orig>
+            <CST>00</CST>
+            <modBC>3</modBC>
+            <vBC>2111.46</vBC>
+            <pICMS>17.0000</pICMS>
+            <vICMS>358.95</vICMS>
+          </ICMS00>
+        </ICMS>
+        <IPI>
+          <cEnq>999</cEnq>
+          <IPITrib>
+            <CST>50</CST>
+            <vBC>2111.46</vBC>
+            <pIPI>5.0000</pIPI>
+            <vIPI>105.57</vIPI>
+          </IPITrib>
+        </IPI>
+      </imposto>
+    </det>
+    <det nItem="4">
+      <prod>
+        <cProd>TMI32A</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>TOMADA INDUSTRIAL 3P+T 32A 380V</xProd>
+        <NCM>85366990</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>UN</uCom>
+        <qCom>25.0000</qCom>
+        <vUnCom>56.8000000000</vUnCom>
+        <vProd>1420.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>UN</uTrib>
+        <qTrib>25.0000</qTrib>
+        <vUnTrib>56.8000000000</vUnTrib>
+        <vFrete>28.43</vFrete>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMS00>
+            <orig>0</orig>
+            <CST>00</CST>
+            <modBC>3</modBC>
+            <vBC>1448.43</vBC>
+            <pICMS>17.0000</pICMS>
+            <vICMS>246.23</vICMS>
+          </ICMS00>
+        </ICMS>
+        <IPI>
+          <cEnq>999</cEnq>
+          <IPITrib>
+            <CST>50</CST>
+            <vBC>1448.43</vBC>
+            <pIPI>6.5000</pIPI>
+            <vIPI>94.15</vIPI>
+          </IPITrib>
+        </IPI>
+      </imposto>
+    </det>
+    <det nItem="5">
+      <prod>
+        <cProd>DR40A</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>INTERRUPTOR DR BIPOLAR 40A 30MA</xProd>
+        <NCM>85363000</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>UN</uCom>
+        <qCom>10.0000</qCom>
+        <vUnCom>119.9000000000</vUnCom>
+        <vProd>1199.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>UN</uTrib>
+        <qTrib>10.0000</qTrib>
+        <vUnTrib>119.9000000000</vUnTrib>
+        <vFrete>24.00</vFrete>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMS00>
+            <orig>0</orig>
+            <CST>00</CST>
+            <modBC>3</modBC>
+            <vBC>1223.00</vBC>
+            <pICMS>17.0000</pICMS>
+            <vICMS>207.91</vICMS>
+          </ICMS00>
+        </ICMS>
+        <IPI>
+          <cEnq>999</cEnq>
+          <IPITrib>
+            <CST>50</CST>
+            <vBC>1223.00</vBC>
+            <pIPI>5.0000</pIPI>
+            <vIPI>61.15</vIPI>
+          </IPITrib>
+        </IPI>
+      </imposto>
+    </det>
+    <total>
+      <ICMSTot>
+        <vBC>10391.00</vBC>
+        <vICMS>1766.47</vICMS>
+        <vProd>10187.00</vProd>
+        <vFrete>204.00</vFrete>
+        <vIPI>347.57</vIPI>
+        <vNF>10738.57</vNF>
+      </ICMSTot>
+    </total>
+    <transp>
+      <modFrete>0</modFrete>
+    </transp>
+  </infNFe>
+  </NFe>
+</nfeProc>
