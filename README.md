@@ -10,7 +10,6 @@ Planilhas que resolvem rotinas de **compras, estoque, vendas e frete** com Excel
 |---|---|---|
 | [**Compras, Estoque e Vendas (v2)**](nf-estoque-venda-v2/) | Importa o XML da NF-e de compra, controla o estoque e faz orçamentos e vendas | Formulários, custo médio ponderado, histórico do cliente, PDF simulado da nota |
 | [**Calculadora de Frete Fracionado**](calculadora-frete/) | Forma o preço de carga fracionada a partir do custo por km de cada veículo | Peso cubado e taxado, ocupação do veículo, PDF do orçamento |
-| [**NF de Compra → Preço de Venda (v1)**](nf-compra-venda/) | Lê o XML da compra, calcula custo e preço de venda e gera o espelho da nota | *Markup divisor*; primeira versão da ideia que evoluiu para a v2 |
 
 ## Como testar
 
